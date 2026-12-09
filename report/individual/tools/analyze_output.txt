@@ -1,0 +1,11 @@
+normal rows with >=1 cand: 8048 mean cand 1.189 frac rows >1 cand 0.181 | frames where greedy!=hungarian 7 / 1703 | dets with >1 track in gate frac 0.24
+dense rows with >=1 cand: 8332 mean cand 1.162 frac rows >1 cand 0.151 | frames where greedy!=hungarian 12 / 1726 | dets with >1 track in gate frac 0.215
+ORU calls 1907 [(2, 1407), (3, 332), (4, 98), (5, 45), (6, 12), (7, 6), (8, 2), (9, 2), (11, 2), (10, 1)]
+t=1.9 gt17=(31.8,-1.6) sc=True gt18=(31.5,-2.7) sc=True T6=(31.8,-1.4)
+t=2.0 gt17=(32.6,-1.6) sc=True gt18=(32.3,-2.7) sc=True T6=(32.6,-1.2)
+t=2.1 gt17=(33.4,-1.6) sc=True gt18=(33.1,-2.7) sc=True T6=(33.3,-1.8) T7=(33.3,-1.9)
+t=2.2 gt17=(34.2,-1.6) sc=True gt18=(33.9,-2.7) sc=True T6=(34.0,-2.1)
+t=2.3 gt17=(35.0,-1.6) sc=True gt18=(34.7,-2.7) sc=True T6=(34.8,-2.5) T7=(35.1,-1.4)
+t=2.4 gt17=(35.8,-1.6) sc=True gt18=(35.5,-2.7) sc=True T6=(35.5,-2.5) T7=(35.8,-1.4)
+t=2.5 gt17=(36.6,-1.6) sc=True gt18=(36.3,-2.7) sc=True T6=(36.3,-2.8) T7=(36.6,-1.6)
+t=2.6 gt17=(37.4,-1.6) sc=True gt18=(37.1,-2.7) sc=True T6=(37.1,-2.9) T7=(37.3,-1.3)
